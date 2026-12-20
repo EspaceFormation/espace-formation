@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فضاء التكوين ومجال الكفاءة | مركز تكوين مهني مرخص -صفاقس الناصرية/جبنيانة</title>
+  <!-- خط Cairo العربي العصري -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            brandBlue: '#1E408A',
+            brandBlueDark: '#163273',
+            brandRed: '#DC2626',
+            brandRedHover: '#E11D48',
+            pageBg: '#F8FAFC',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .hero-pattern {
+      background-image:
+        radial-gradient(circle at 15% 50%, rgba(220, 38, 38, 0.18), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(255, 255, 255, 0.12), transparent 35%),
+        linear-gradient(115deg, rgba(22, 50, 115, 0.96) 0%, rgba(30, 64, 138, 0.92) 50%, rgba(22, 50, 115, 0.96) 100%);
+    }
+  </style>
+</head>
+<body class="font-cairo bg-pageBg text-slate-800 antialiased overflow-x-hidden">
+
+  <!-- 1. الشريط العلوي الرفيع للتواصل السريع -->
+  <div class="bg-brandBlueDark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between">
+      <a href="tel:27750007"
+         class="inline-flex items-center gap-2 bg-brandRed hover:bg-brandRedHover text-white text-xs sm:text-sm font-bold px-3.5 py-1 rounded-full shadow-sm transition-colors">
+        <!-- أيقونة هاتف -->
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+        </svg>
+        <span dir="ltr">اتصل بنا: 27750007</span>
+      </a>
+      <span class="hidden sm:inline-flex items-center gap-1.5 text-xs text-blue-100">
+        <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+        </svg>
+        شارع فرحات حشاد، جبنيانة - صفاقس
+      </span>
+    </div>
+  </div>
+
+  <!-- 2. شريط التنقل الرئيسي (Header) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- الشعار واسم المركز (يمين) -->
+      <a href="#home" class="flex items-center gap-3 group shrink-0">
+        <!-- شعار دائري SVG مطابق لهوية المركز (قبعة التخرج + صورتا شاب وشابة بالأزرق والأحمر) -->
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white border-2 border-brandRed/20 shadow-sm flex items-center justify-center p-0.5 shrink-0">
+          <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="شعار فضاء التكوين ومجال الكفاءة">
+            <!-- قوس أحمر خارجي -->
+            <path d="M18 76 A46 46 0 1 1 102 76" fill="none" stroke="#DC2626" stroke-width="10" stroke-linecap="round" />
+            <!-- قوس أزرق سفلي -->
+            <path d="M26 94 A44 44 0 0 0 94 94" fill="none" stroke="#1E408A" stroke-width="8" stroke-linecap="round" />
+            <!-- قبعة التخرج (نصف أحمر ونصف أزرق) -->
+            <polygon points="60,22 36,33 60,44 60,22" fill="#DC2626" />
+            <polygon points="60,22 84,33 60,44 60,22" fill="#1E408A" />
+            <rect x="48" y="39" width="24" height="6" rx="2" fill="#1E408A" />
+            <!-- صورة ظلية (شاب - أزرق) -->
+            <path d="M36 86 C36 74 37 64 42 58 C45 54 51 54 54 59 C56 62 55 68 53 72 C52 75 53 81 55 86 Z" fill="#1E408A" />
+            <!-- صورة ظلية (شابة - أحمر) -->
+            <path d="M64 86 C64 73 66 63 72 58 C76 54 83 56 85 63 C87 70 84 78 86 86 Z" fill="#DC2626" />
+            <!-- شريط أحمر سفلي -->
+            <rect x="14" y="84" width="92" height="14" rx="7" fill="#DC2626" />
+            <line x1="18" y1="81" x2="102" y2="81" stroke="#1E408A" stroke-width="2" />
+            <line x1="18" y1="101" x2="102" y2="101" stroke="#1E408A" stroke-width="2" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="text-base sm:text-xl font-extrabold text-brandBlue group-hover:text-brandBlueDark transition-colors">
+            فضاء التكوين ومجال الكفاءة
+          </div>
+          <div class="text-[11px] sm:text-xs font-semibold text-slate-500 flex items-center gap-1 mt-0.5">
+            <span class="w-2 h-2 rounded-full bg-brandRed inline-block"></span>
+            مركز تكوين مهني مرخص -صفاقس الناصرية/جبنيانة
+          </div>
+        </div>
+      </a>
+
+      <!-- روابط التنقل (يسار - سطح المكتب) -->
+      <nav class="hidden md:flex items-center gap-1 lg:gap-2 font-bold text-sm">
+        <a href="#home" class="px-3 py-2 rounded-lg text-brandRed bg-red-50 transition-colors">الرئيسية</a>
+        <a href="#about" class="px-3 py-2 rounded-lg text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">عن المركز</a>
+        <a href="#courses" class="px-3 py-2 rounded-lg text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">دوراتنا التكوينية</a>
+        <a href="#gallery" class="px-3 py-2 rounded-lg text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">معرض الورشات</a>
+        <a href="#contact" class="px-3 py-2 rounded-lg text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">اتصل بنا</a>
+      </nav>
+
+      <!-- زر القائمة للهاتف -->
+      <button id="mobileMenuBtn" type="button" aria-label="فتح القائمة"
+              class="md:hidden p-2.5 rounded-xl border border-slate-200 text-brandBlue hover:bg-slate-100 transition-colors">
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- قائمة الهاتف المنسدلة -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl font-bold text-brandRed bg-red-50">الرئيسية</a>
+      <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-slate-100">عن المركز</a>
+      <a href="#courses" class="mobile-link block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-slate-100">دوراتنا التكوينية</a>
+      <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-slate-100">معرض الورشات</a>
+      <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-slate-100">اتصل بنا</a>
+    </div>
+  </header>
+
+  <!-- 3. الواجهة الرئيسية (Hero Section) -->
+  <section id="home" class="relative hero-pattern text-white overflow-hidden">
+    <!-- خلفية زخرفية ثلاثية الأبعاد/أيقونات للورشات -->
+    <div class="absolute inset-0 pointer-events-none opacity-15">
+      <div class="grid grid-cols-2 md:grid-cols-4 h-full">
+        <div class="border-l border-white/10 flex items-center justify-center p-8">
+          <svg class="w-40 h-40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M12 2C8 2 5 5 5 9c0 2 .8 3.8 2 5v4h10v-4c1.2-1.2 2-3 2-5 0-4-3-7-7-7z" />
+            <path d="M7 18h10v3H7z" />
+          </svg>
+        </div>
+        <div class="border-l border-white/10 hidden md:flex items-center justify-center p-8">
+          <svg class="w-36 h-36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M8 12h8M12 8v8" />
+          </svg>
+        </div>
+        <div class="border-l border-white/10 flex items-center justify-center p-8">
+          <svg class="w-36 h-36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="6" cy="6" r="3" />
+            <circle cx="6" cy="18" r="3" />
+            <path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12" />
+          </svg>
+        </div>
+        <div class="hidden md:flex items-center justify-center p-8">
+          <svg class="w-40 h-40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M12 3l9 4.5-9 4.5L3 7.5 12 3z" />
+            <path d="M6 10.5V15c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
+      <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/25 text-white text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+        <span class="w-2 h-2 rounded-full bg-brandRed animate-pulse"></span>
+        Espace des Formations et Domaine des Compétences
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight drop-shadow-sm">
+        فضاء التكوين ومجال الكفاءة
+      </h1>
+
+      <p class="mt-5 text-base sm:text-xl text-blue-100 font-medium max-w-3xl mx-auto leading-relaxed">
+        مركز التكوين المهني بجبنيانة - بوابتك لاكتساب المهارات العملية والشهادات المهنية المعتمدة
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#courses"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brandRed hover:bg-brandRedHover text-white font-bold text-base px-8 py-3.5 rounded-xl shadow-lg shadow-red-900/30 transition-all hover:-translate-y-0.5">
+          استكشف دوراتنا
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+          </svg>
+        </a>
+        <a href="tel:27750007"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border-2 border-white/70 font-bold text-base px-8 py-3.5 rounded-xl backdrop-blur-sm transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          <span>اتصل بنا مباشرة: <span dir="ltr">27 750 007</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. قسم عن المركز (About Section) -->
+  <section id="about" class="py-14 sm:py-16 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandBlue">عن المركز</h2>
+        <div class="w-16 h-1 bg-brandRed rounded-full mx-auto mt-3 mb-4"></div>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
+          مركز مرخص يضمن تكويناً تطبيقياً 100% لتأهيل الشباب والراغبين في إطلاق مشاريعهم الخاصة بجبنيانة وجهة صفاقس.
+        </p>
+      </div>
+
+      <!-- 4 بطاقات مميزات -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="flex items-center justify-center gap-3 bg-pageBg border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-brandBlue/40 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z" />
+            </svg>
+          </div>
+          <span class="font-bold text-slate-800 text-base">تكوين تطبيقي وعملي</span>
+        </div>
+
+        <div class="flex items-center justify-center gap-3 bg-pageBg border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-brandBlue/40 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-brandRed flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+            </svg>
+          </div>
+          <span class="font-bold text-slate-800 text-base">شهادات معتمدة</span>
+        </div>
+
+        <div class="flex items-center justify-center gap-3 bg-pageBg border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-brandBlue/40 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+            </svg>
+          </div>
+          <span class="font-bold text-slate-800 text-base">مؤطرون ذوو خبرة</span>
+        </div>
+
+        <div class="flex items-center justify-center gap-3 bg-pageBg border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-brandBlue/40 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-brandRed flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+            </svg>
+          </div>
+          <span class="font-bold text-slate-800 text-base">تجهيزات حديثة</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. المحتوى الرئيسي: عمودين (التخصصات والدورات + الشريط الجانبي لأوقات العمل والتواصل) -->
+  <section id="courses" class="py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- العمود الرئيسي الواسع: أبرز التخصصات والدورات -->
+        <div class="lg:col-span-9">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-brandBlue">أبرز التخصصات والدورات</h2>
+              <div class="w-16 h-1 bg-brandRed rounded-full mt-2.5"></div>
+            </div>
+            <p class="text-sm text-slate-500 font-medium">برامج تطبيقية مصممة لمتطلبات سوق الشغل</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- بطاقة 1: الحلاقة والتجميل -->
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-brandBlue to-brandBlueDark relative overflow-hidden">
+                <img src="images/haircut.jpg" alt="الحلاقة والتجميل" class="w-full h-full object-cover" />
+                <div class="absolute top-3 right-3 bg-slate-900/60 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">رجال ونساء</div>
+              </div>
+              <div class="p-5 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-slate-900 mb-2">الحلاقة والتجميل</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+                  بتخصيص الرجال والنساء، يغطي العناية بالشعر، التصفيف، ومهارات التجميل الحديثة.
+                </p>
+                <div class="flex items-center justify-between text-xs font-bold text-slate-500 border-t border-slate-100 pt-3 mb-4">
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    تكوين مستمر
+                  </span>
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandRed" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    شهادة معتمدة
+                  </span>
+                </div>
+                <button type="button" onclick="openCourseModal('hair')"
+                        class="w-full bg-brandBlue hover:bg-brandBlueDark text-white font-bold text-sm py-2.5 rounded-xl transition-colors">
+                  تفاصيل الدورة
+                </button>
+              </div>
+            </article>
+
+            <!-- بطاقة 2: صناعة المرطبات الأوروبية -->
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-brandRed to-rose-800 relative overflow-hidden">
+                <img src="images/patisserie.jpg" alt="صناعة المرطبات الأوروبية" class="w-full h-full object-cover" />
+                <div class="absolute top-3 right-3 bg-slate-900/60 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">الأكثر طلباً</div>
+              </div>
+              <div class="p-5 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-slate-900 mb-2">صناعة المرطبات الأوروبية</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+                  تكوين شامل في صناعة المرطبات الأوروبية، الفطائر، والحلويات العصرية.
+                </p>
+                <div class="flex items-center justify-between text-xs font-bold text-slate-500 border-t border-slate-100 pt-3 mb-4">
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    المدة: 6 أشهر
+                  </span>
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandRed" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    شهادة معتمدة
+                  </span>
+                </div>
+                <button type="button" onclick="openCourseModal('pastry')"
+                        class="w-full bg-brandBlue hover:bg-brandBlueDark text-white font-bold text-sm py-2.5 rounded-xl transition-colors">
+                  تفاصيل الدورة
+                </button>
+              </div>
+            </article>
+
+            <!-- بطاقة 3: دورات سريعة وتخصصية -->
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+              <div class="h-44 bg-gradient-to-br from-slate-800 via-brandBlue to-brandBlueDark relative overflow-hidden">
+                <img src="images/multi_specialities.jpg" alt="دورات سريعة وتخصصية" class="w-full h-full object-cover" />
+                <div class="absolute top-3 right-3 bg-slate-900/60 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">مكثفة</div>
+              </div>
+              <div class="p-5 flex-1 flex flex-col">
+                <h3 class="text-lg font-extrabold text-slate-900 mb-2">دورات سريعة وتخصصية</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">
+                  العناية بالأظافر، الحنة والحرقوس، وتركيب الزيوت الطبيعية.
+                </p>
+                <div class="flex items-center justify-between text-xs font-bold text-slate-500 border-t border-slate-100 pt-3 mb-4">
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    تكوين عملي مكثف
+                  </span>
+                  <span class="inline-flex items-center gap-1">
+                    <svg class="w-4 h-4 text-brandRed" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    شهادة معتمدة
+                  </span>
+                </div>
+                <button type="button" onclick="openCourseModal('short')"
+                        class="w-full bg-brandBlue hover:bg-brandBlueDark text-white font-bold text-sm py-2.5 rounded-xl transition-colors">
+                  تفاصيل الدورة
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- الشريط الجانبي: أوقات العمل والتواصل -->
+        <aside id="contact" class="lg:col-span-3">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sticky top-24">
+            <h3 class="text-lg font-extrabold text-brandBlue border-b border-slate-100 pb-3 mb-4 flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-brandRed"></span>
+              أوقات العمل والتواصل
+            </h3>
+
+            <!-- أوقات العمل -->
+            <div class="space-y-3 mb-5">
+              <div class="flex items-start gap-2.5 text-sm">
+                <svg class="w-5 h-5 text-brandRed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <div class="space-y-1 text-slate-700 leading-snug">
+                  <div class="font-bold text-slate-900">أوقات العمل:</div>
+                  <p>من الإثنين إلى الجمعة:<br><span class="font-semibold text-brandBlue">08:00 صباحاً - 16:00 مساءً</span></p>
+                  <p>السبت:<br><span class="font-semibold text-brandBlue">08:00 صباحاً - 13:00 بعد الزوال</span></p>
+                  <p>الأحد: <span class="font-bold text-brandRed">يوم راحة</span></p>
+                </div>
+              </div>
+
+              <!-- العنوان -->
+              <div class="flex items-start gap-2.5 text-sm pt-3 border-t border-slate-100">
+                <svg class="w-5 h-5 text-brandRed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <div>
+                  <div class="font-bold text-slate-900">العنوان:</div>
+                  <p class="text-slate-600">شارع فرحات حشاد، جبنيانة، تونس</p>
+                </div>
+              </div>
+
+              <!-- الهاتف -->
+              <div class="flex items-start gap-2.5 text-sm pt-3 border-t border-slate-100">
+                <svg class="w-5 h-5 text-brandRed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+                <div>
+                  <div class="font-bold text-slate-900">الهاتف:</div>
+                  <a href="tel:27750007" dir="ltr" class="text-base font-extrabold text-brandBlue hover:text-brandRed transition-colors">
+                    27750007
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- صف أزرار التواصل -->
+            <div class="flex items-center justify-between gap-2 pt-4 border-t border-slate-100">
+              <a href="tel:27750007" title="اتصال هاتفي"
+                 class="w-10 h-10 rounded-xl bg-blue-50 text-brandBlue hover:bg-brandBlue hover:text-white flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </a>
+              <button type="button" onclick="showContactInfo('واتساب')" title="رقم واتساب"
+                      class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+                </svg>
+              </button>
+              <button type="button" onclick="showContactInfo('فيسبوك')" title="فيسبوك"
+                      class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-700 hover:text-white flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.5l.5-3h-3V9.5c0-.28.22-.5.5-.5z" />
+                </svg>
+              </button>
+              <button type="button" onclick="showContactInfo('إنستغرام')" title="إنستغرام"
+                      class="w-10 h-10 rounded-xl bg-rose-50 text-brandRed hover:bg-brandRed hover:text-white flex items-center justify-center transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect width="16" height="16" x="4" y="4" rx="4" />
+                  <circle cx="12" cy="12" r="3.5" />
+                  <circle cx="16.5" cy="7.5" r="0.8" fill="currentColor" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. قسم معرض الورشات -->
+  <section id="gallery" class="py-14 sm:py-16 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandBlue">معرض الورشات</h2>
+        <div class="w-16 h-1 bg-brandRed rounded-full mx-auto mt-3 mb-3"></div>
+        <p class="text-slate-600 text-sm sm:text-base">لمحة عن فضاءات التكوين والتطبيق العملي داخل المركز</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+          <div class="h-44 bg-gradient-to-br from-brandBlue to-slate-900 flex items-center justify-center text-white group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-16 h-16 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="6" cy="6" r="3" />
+              <circle cx="6" cy="18" r="3" />
+              <path stroke-linecap="round" d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12" />
+            </svg>
+          </div>
+          <div class="p-4 bg-white">
+            <h4 class="font-bold text-slate-900 text-sm">ورشة الحلاقة والتجميل</h4>
+            <p class="text-xs text-slate-500 mt-1">تطبيقات عملية للرجال والنساء</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+          <div class="h-44 bg-gradient-to-br from-brandRed to-rose-900 flex items-center justify-center text-white group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-16 h-16 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.87c1.355 0 2.697.055 4.024.165C17.155 8.51 18 9.473 18 10.608v2.513m-3-4.87v-1.5m-6 1.5v-1.5m12 9.75l-1.5.75a3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0L3 16.5" />
+            </svg>
+          </div>
+          <div class="p-4 bg-white">
+            <h4 class="font-bold text-slate-900 text-sm">ورشة المرطبات الأوروبية</h4>
+            <p class="text-xs text-slate-500 mt-1">أفران ومعدات حلويات عصرية</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+          <div class="h-44 bg-gradient-to-br from-brandBlueDark to-rose-700 flex items-center justify-center text-white group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-16 h-16 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+            </svg>
+          </div>
+          <div class="p-4 bg-white">
+            <h4 class="font-bold text-slate-900 text-sm">العناية بالأظافر والحنة</h4>
+            <p class="text-xs text-slate-500 mt-1">دورات الحنة والحرقوس والزيوت</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
+          <div class="h-44 bg-gradient-to-br from-slate-700 to-brandBlue flex items-center justify-center text-white group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-16 h-16 opacity-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+            </svg>
+          </div>
+          <div class="p-4 bg-white">
+            <h4 class="font-bold text-slate-900 text-sm">التجهيزات والفضاء الداخلي</h4>
+            <p class="text-xs text-slate-500 mt-1">قاعات مجهزة ومريحة للمتدربين</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. التذييل (Footer) -->
+  <footer class="bg-brandBlueDark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+          <h3 class="text-lg font-extrabold mb-2">فضاء التكوين ومجال الكفاءة</h3>
+          <p class="text-sm text-blue-100 leading-relaxed">
+            مركز تكوين مهني مرخص بجبنيانة يضمن تكويناً تطبيقياً متقناً يؤهلك لدخول سوق الشغل بثقة.
+          </p>
+        </div>
+        <div class="text-sm text-blue-100 space-y-1.5">
+          <div class="font-bold text-white mb-2">العنوان والتواصل</div>
+          <p>شارع فرحات حشاد، جبنيانة، صفاقس، تونس</p>
+          <p>الهاتف: <a href="tel:27750007" dir="ltr" class="font-bold text-white hover:text-red-300 transition-colors">27750007</a></p>
+        </div>
+        <div class="text-sm text-blue-100 space-y-1.5">
+          <div class="font-bold text-white mb-2">أوقات العمل</div>
+          <p>الإثنين - الجمعة: 08:00 - 16:00</p>
+          <p>السبت: 08:00 - 13:00 | الأحد: راحة</p>
+        </div>
+      </div>
+      <div class="border-t border-white/15 mt-8 pt-5 text-center text-xs text-blue-200">
+        © 2026 فضاء التكوين ومجال الكفاءة - جميع الحقوق محفوظة
+      </div>
+    </div>
+  </footer>
+
+  <!-- نافذة تفاصيل الدورة / معلومات التواصل (Modal) -->
+  <div id="infoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden">
+      <div class="bg-brandBlue text-white px-6 py-4 flex items-center justify-between">
+        <h3 id="modalTitle" class="font-extrabold text-lg">تفاصيل الدورة</h3>
+        <button type="button" onclick="closeModal()" class="text-white/80 hover:text-white p-1" aria-label="إغلاق">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <p id="modalDesc" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div id="modalMeta" class="bg-pageBg border border-slate-200 rounded-xl p-4 text-sm space-y-1.5 text-slate-700"></div>
+        <div class="flex items-center gap-3 pt-2">
+          <a href="tel:27750007"
+             class="flex-1 text-center bg-brandRed hover:bg-brandRedHover text-white font-bold text-sm py-2.5 rounded-xl transition-colors">
+            اتصل للاستفسار: 27750007
+          </a>
+          <button type="button" onclick="closeModal()"
+                  class="px-5 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-bold text-sm hover:bg-slate-100 transition-colors">
+            إغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // قائمة الهاتف المنسدلة
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // بيانات الدورات للنافذة التفاعلية
+    const coursesData = {
+      hair: {
+        title: 'دورة الحلاقة والتجميل',
+        desc: 'تكوين تطبيقي متكامل بتخصيص للرجال والنساء يشمل القص الحديث، التصفيف، العناية بالشعر، ومهارات التجميل الأساسية مع تأطير مباشر داخل ورشة مجهزة.',
+        meta: [
+          'الفئة: رجال ونساء',
+          'الطبيعة: تكوين تطبيقي وعملي 100%',
+          'الشهادة: شهادة مهنية معتمدة',
+        ],
+      },
+      pastry: {
+        title: 'دورة صناعة المرطبات الأوروبية',
+        desc: 'برنامج شامل يمتد على 6 أشهر لتعلم أساسيات وتقنيات صناعة المرطبات الأوروبية، الفطائر، الكعك، والحلويات العصرية مع تطبيقات عملية مستمرة.',
+        meta: [
+          'المدة: 6 أشهر',
+          'الطبيعة: ورشات تطبيقية يومية',
+          'الشهادة: شهادة مهنية معتمدة',
+        ],
+      },
+      short: {
+        title: 'الدورات السريعة والتخصصية',
+        desc: 'دورات عملية مكثفة تمنحك مهارات مطلوبة بسرعة في مجالات العناية بالأظافر، فنون الحنة والحرقوس، وتركيب الزيوت الطبيعية.',
+        meta: [
+          'التخصصات: أظافر، حنة وحرقوس، زيوت طبيعية',
+          'الطبيعة: تكوين عملي مكثف',
+          'الشهادة: شهادة مهنية معتمدة',
+        ],
+      },
+    };
+
+    const modal = document.getElementById('infoModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalMeta = document.getElementById('modalMeta');
+
+    function openCourseModal(key) {
+      const course = coursesData[key];
+      if (!course) return;
+      modalTitle.textContent = course.title;
+      modalDesc.textContent = course.desc;
+      modalMeta.innerHTML = course.meta
+        .map((item) => `<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brandRed"></span><span>${item}</span></div>`)
+        .join('');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function showContactInfo(platform) {
+      modalTitle.textContent = `التواصل عبر ${platform}`;
+      modalDesc.textContent = `للاستفسار عن الدورات والتسجيل عبر ${platform} أو هاتفياً، يمكنك الاتصال مباشرة بالمركز على الرقم التالي أو زيارتنا في مقر المركز.`;
+      modalMeta.innerHTML = `
+        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brandRed"></span><span>الهاتف: <strong dir="ltr">27750007</strong></span></div>
+        <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brandRed"></span><span>العنوان: شارع فرحات حشاد، جبنيانة، تونس</span></div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+  </script>
+</body>
+</html>
